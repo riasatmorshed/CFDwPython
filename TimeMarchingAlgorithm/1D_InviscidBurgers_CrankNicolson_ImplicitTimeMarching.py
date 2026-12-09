@@ -2,7 +2,7 @@
 """
 Created on Thu Jul  2 18:26:14 2026
 
-@author: riasa
+@author: riasat
 
 Key Takeaways:
     1. The np.dot() function not just does dot product but also sum them up
